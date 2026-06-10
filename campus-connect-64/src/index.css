@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CampusLoop Design System - Dark Glass Morphism */
+
+@layer base {
+  :root {
+    /* Dark gradient backgrounds */
+    --background: 222 84% 5%;
+    --foreground: 213 31% 91%;
+    --surface: 222 84% 7%;
+    
+    /* Glass morphism colors */
+    --glass: rgba(255, 255, 255, 0.04);
+    --glass-border: rgba(255, 255, 255, 0.03);
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    
+    /* Purple/Cyan accent theme */
+    --accent-purple: 262 83% 58%;
+    --accent-cyan: 188 94% 43%;
+    --accent-gradient: linear-gradient(90deg, hsl(262 83% 58%), hsl(188 94% 43%));
+    
+    /* Card and surfaces */
+    --card: 222 84% 7%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 222 84% 7%;
+    --popover-foreground: 213 31% 91%;
+
+    /* Primary brand colors */
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 262 83% 48%;
+
+    /* Secondary colors */
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 213 31% 91%;
+
+    /* Muted colors */
+    --muted: 215 28% 58%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Accent colors */
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status colors */
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 86% 97%;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 355 25% 95%;
+
+    /* Border and input */
+    --border: 217 19% 27%;
+    --input: 217 19% 27%;
+    --ring: 262 83% 58%;
+
+    /* Gradients */
+    --gradient-bg: linear-gradient(135deg, hsl(222 84% 5%) 0%, hsl(220 91% 7%) 100%);
+    --gradient-card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    --gradient-primary: linear-gradient(90deg, hsl(262 83% 58%), hsl(188 94% 43%));
+    --gradient-logo: linear-gradient(135deg, hsl(262 83% 58%), hsl(188 94% 43%));
+    
+    /* Glass morphism shadows */
+    --shadow-glass: 0 6px 30px rgba(2,6,23,0.7);
+    --shadow-sm: 0 1px 2px 0 rgba(2,6,23,0.3);
+    --shadow: 0 4px 6px -1px rgba(2,6,23,0.4), 0 2px 4px -1px rgba(2,6,23,0.3);
+    --shadow-md: 0 6px 30px rgba(2,6,23,0.7);
+    --shadow-lg: 0 10px 15px -3px rgba(2,6,23,0.5), 0 4px 6px -2px rgba(2,6,23,0.4);
+    --shadow-glow: 0 6px 20px rgba(124,58,237,0.15);
+
+    /* Transitions */
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Same as root - we're already dark theme */
+    --background: 222 84% 5%;
+    --foreground: 213 31% 91%;
+    --surface: 222 84% 7%;
+    
+    --card: 222 84% 7%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 240 10% 6%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 203 89% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 203 89% 43%;
+
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 203 89% 53%;
+
+    --shadow-sm: 0 1px 2px 0 hsl(240 3.7% 15.9% / 0.5);
+    --shadow: 0 1px 3px 0 hsl(240 3.7% 15.9% / 0.4), 0 1px 2px 0 hsl(240 3.7% 15.9% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(240 3.7% 15.9% / 0.4), 0 2px 4px -1px hsl(240 3.7% 15.9% / 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(240 3.7% 15.9% / 0.4), 0 4px 6px -2px hsl(240 3.7% 15.9% / 0.3);
+    --shadow-buzz: 0 8px 30px -8px hsl(203 89% 53% / 0.6);
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  /* Custom scrollbar styles */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/30;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/50;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: var(--gradient-card);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-glass);
+    backdrop-filter: blur(6px);
+    transition: var(--transition-smooth);
+  }
+  
+  .glass-card:hover {
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  }
+  
+  .campus-gradient {
+    background: var(--gradient-primary);
+  }
+  
+  .campus-logo {
+    background: var(--gradient-logo);
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .campus-bg {
+    background: var(--gradient-bg);
+  }
+  
+  .glass-input {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.04);
+  }
+  
+  .glass-input:focus {
+    border-color: rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.02);
+  }
+  
+  .tab-button {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.02);
+    color: hsl(var(--muted-foreground));
+    transition: var(--transition-smooth);
+  }
+  
+  .tab-button.active {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+    color: hsl(var(--foreground));
+  }
+}
